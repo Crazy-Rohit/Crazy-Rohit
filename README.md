@@ -41,7 +41,7 @@ I'm a Computer Science graduate (B.Tech) from Symbiosis University of Applied Sc
 **Associate AI Engineer — Healthplans.ai** &nbsp;`Sep 2026 – Present`
 
 - Lead AI/ML projects from data preparation to model development and validation.
-- Build and optimize classification and regression models using Python/R.
+- Build and optimize classification and regression models using Python.
 - Drive experimentation and development of end-to-end AI/ML pipelines.
 - Create data visualizations and deliver insights to support business decisions.
 
