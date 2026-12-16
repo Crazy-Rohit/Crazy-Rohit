@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Computer Science graduate (B.Tech) from Symbiosis University of Applied Sciences, Indore, with a CGPA of 9.84/10. I'm passionate about building AI-powered systems, scalable backend APIs, and full stack web applications. Currently working as an Associate AI Engineer at Healthplans.ai, I've published many research papers across IEEE and IJIES, won hackathons, and shipped production-grade ML systems. I'm actively open to internships and full-time opportunities in AI/ML and full stack development.
+I'm a Computer Science graduate (B.Tech) from Symbiosis University of Applied Sciences, Indore, with a CGPA of 9.84/10. I'm passionate about building AI-powered systems, scalable backend APIs, and full-stack web applications. Currently working as an Associate AI Engineer at Healthplans.ai, I've published many research papers across IEEE and IJIES, won hackathons, and shipped production-grade ML systems. I'm actively open to internships and full-time opportunities in AI/ML and full stack development.
 
 ---
 
